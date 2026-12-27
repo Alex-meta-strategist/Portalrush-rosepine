@@ -1,0 +1,10 @@
+# Minotaure, animation « sonne », pose 22
+scoreboard players set @s moteur.pose 135
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.0008f,-1.75974f,0.0319f],left_rotation:[0f,0f,0.0001f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.0035f,-0.64334f,1.0198f],left_rotation:[0.0299f,0.0011f,-0.0004f,0.9996f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.0538f,-2.17524f,0.938f],left_rotation:[-0.057f,0.0799f,-0.1384f,0.9855f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.8433f,-0.62934f,0.1854f],left_rotation:[-0.0641f,-0.0236f,0.101f,0.9925f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.3089f,-2.60434f,0.1266f],left_rotation:[0.2216f,0.0025f,0.0036f,0.9751f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.3121f,-2.02944f,0.0945f],left_rotation:[-0.1789f,0.0004f,0.0003f,0.9839f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.3126f,-2.61304f,0.0833f],left_rotation:[0.258f,0.0001f,0.0001f,0.9661f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

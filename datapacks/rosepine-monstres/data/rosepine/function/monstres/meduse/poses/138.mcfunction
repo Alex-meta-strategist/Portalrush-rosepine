@@ -1,0 +1,11 @@
+# Méduse, animation « queue », pose 4
+scoreboard players set @s moteur.pose 139
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.0322f,0.699f,0.1839f],left_rotation:[-0.3852f,0.1051f,0.1154f,0.9096f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os27] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.5264f,-1.225f,1.1964f],left_rotation:[-0.3347f,-0.2387f,0.3646f,0.8355f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os32] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.0482f,-3.9892f,0.5229f],left_rotation:[0f,-0.9997f,0f,0.0262f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os33] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.8183f,-3.9876f,1.2384f],left_rotation:[0f,-0.9328f,0f,-0.3605f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os34] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.1814f,-4.0173f,1.6057f],left_rotation:[0f,-0.7496f,0f,-0.6619f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os35] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.4898f,-4.047f,1.4934f],left_rotation:[0f,0.4897f,0f,0.8719f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os36] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9184f,-4.1595f,1.0384f],left_rotation:[0f,0.196f,0f,0.9806f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os37] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9886f,-4.147f,0.3735f],left_rotation:[0f,-0.0881f,0f,0.9961f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

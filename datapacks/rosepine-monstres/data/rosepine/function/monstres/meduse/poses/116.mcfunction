@@ -1,0 +1,10 @@
+# Méduse, animation « idle », pose 17
+scoreboard players set @s moteur.pose 117
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.1464f,0.47038f,0.5947f],left_rotation:[-0.1215f,0.0722f,-0.067f,0.9877f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:13,transformation:{translation:[-0.5015f,0.42368f,0.124f],left_rotation:[-0.4735f,0.0314f,0.2924f,0.8302f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:13,transformation:{translation:[-0.6974f,-2.01192f,0.5547f],left_rotation:[-0.4235f,0.0769f,-0.0835f,0.8988f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os27] run data merge entity @s {start_interpolation:0,interpolation_duration:21,transformation:{translation:[0.7398f,-2.01412f,0.6834f],left_rotation:[-0.0637f,0.0114f,0.1289f,0.9896f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os35] run data merge entity @s {start_interpolation:0,interpolation_duration:21,transformation:{translation:[1.5902f,-4.04722f,0.9287f],left_rotation:[0f,0.9017f,0f,0.4324f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os36] run data merge entity @s {start_interpolation:0,interpolation_duration:21,transformation:{translation:[1.0208f,-4.15972f,1.2132f],left_rotation:[0f,0.767f,0f,0.6416f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os37] run data merge entity @s {start_interpolation:0,interpolation_duration:19,transformation:{translation:[0.2972f,-4.14722f,1.2648f],left_rotation:[0f,0.6902f,0f,0.7237f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

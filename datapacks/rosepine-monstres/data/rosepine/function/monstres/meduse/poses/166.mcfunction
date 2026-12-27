@@ -1,0 +1,17 @@
+# Méduse, animation « regard », pose 16
+scoreboard players set @s moteur.pose 167
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.0456f,0.93458f,0.4634f],left_rotation:[-0.0163f,-0.0101f,-0.0504f,0.9985f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.6258f,0.66818f,0.1575f],left_rotation:[-0.3565f,-0.2158f,0.2706f,0.8678f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.2384f,0.55238f,-0.1312f],left_rotation:[-0.0801f,-0.0141f,-0.1509f,0.9852f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os13] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.3833f,0.94288f,-0.2687f],left_rotation:[-0.4842f,-0.052f,-0.1784f,0.855f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.2393f,0.08698f,-0.8443f],left_rotation:[-0.9306f,0.3022f,-0.0737f,0.1931f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os31] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.3282f,-3.95922f,-0.619f],left_rotation:[0f,-0.508f,0f,0.8613f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os32] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[1.0638f,-3.98892f,-0.7028f],left_rotation:[0f,-0.8188f,0f,0.5741f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os33] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[1.6346f,-3.98732f,-0.2142f],left_rotation:[0f,-0.976f,0f,0.2178f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os34] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[1.7212f,-4.01702f,0.5109f],left_rotation:[0f,-0.9893f,0f,-0.1462f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os35] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[1.3601f,-4.04672f,1.0959f],left_rotation:[0f,0.9019f,0f,0.4318f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os36] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.7974f,-4.15922f,1.4085f],left_rotation:[0f,0.7984f,0f,0.6021f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os37] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.1137f,-4.14672f,1.5004f],left_rotation:[0f,0.7044f,0f,0.7098f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s run function moteur:deplacement/viser
+execute on vehicle at @s rotated ~ 0 run function rosepine:monstres/meduse/coup/regard_28

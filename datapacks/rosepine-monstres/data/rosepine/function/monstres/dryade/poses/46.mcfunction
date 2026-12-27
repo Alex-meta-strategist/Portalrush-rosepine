@@ -1,0 +1,10 @@
+# Dryade, animation « gifle », pose 9
+scoreboard players set @s moteur.pose 47
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[-0.0043f,-0.78503f,0.0141f],left_rotation:[0.0175f,0f,0f,0.9998f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[0f,-0.07583f,0.0566f],left_rotation:[0f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[0.0043f,-0.43833f,-0.2351f],left_rotation:[-0.0349f,0f,0.0058f,0.9994f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[-0.3884f,-0.74343f,0.0481f],left_rotation:[-0.0692f,0.0127f,-0.1212f,0.9901f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.4157f,-1.23903f,0.6362f],left_rotation:[-0.4461f,0.0944f,-0.044f,0.8889f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[0.3951f,-0.74313f,0.0351f],left_rotation:[-0.0346f,-0.0097f,0.1388f,0.9897f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.6177f,-1.33363f,0.1858f],left_rotation:[-0.2421f,0.0462f,0.1476f,0.9578f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

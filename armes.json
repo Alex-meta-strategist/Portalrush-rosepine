@@ -1,0 +1,74 @@
+{
+  "fouet_ronce": {
+    "nom": "Fouet de Ronce",
+    "couleur": "red",
+    "description": "Frappe de loin et retient la cible",
+    "objet": "iron_sword",
+    "degats": 9,
+    "coups_par_seconde": 1.7,
+    "allonge": 2,
+    "usure": 620,
+    "pouvoir": true
+  },
+  "sceptre_seve": {
+    "nom": "Sceptre de Sève",
+    "couleur": "green",
+    "description": "Clic droit : te soigne, toi et tes amis",
+    "objet": "carrot_on_a_stick",
+    "degats": 6,
+    "coups_par_seconde": 1.6
+  },
+  "labrys": {
+    "nom": "Labrys du Minotaure",
+    "couleur": "gold",
+    "description": "Un coup sur trois fauche tout ce qui t'entoure",
+    "objet": "iron_axe",
+    "degats": 16,
+    "coups_par_seconde": 0.95,
+    "usure": 900,
+    "enchantements": {
+      "knockback": 1
+    },
+    "pouvoir": true
+  },
+  "harpe": {
+    "nom": "Harpè",
+    "couleur": "gold",
+    "description": "Tranche deux fois plus fort une cible ralentie",
+    "objet": "netherite_sword",
+    "degats": 13,
+    "coups_par_seconde": 1.6,
+    "usure": 2400,
+    "rarete": "epic",
+    "enchantements": {
+      "sharpness": 3,
+      "unbreaking": 3
+    },
+    "pouvoir": true
+  },
+  "arc_meduse": {
+    "nom": "Arc de Méduse",
+    "couleur": "light_purple",
+    "description": "Chaque flèche change un instant la cible en pierre",
+    "objet": "bow",
+    "degats": 4,
+    "coups_par_seconde": 1.6,
+    "usure": 1200,
+    "rarete": "epic",
+    "enchantements": {
+      "power": 4,
+      "infinity": 1,
+      "unbreaking": 3
+    },
+    "pouvoir": true
+  },
+  "tete_meduse": {
+    "nom": "Tête de Méduse",
+    "couleur": "light_purple",
+    "description": "Clic droit : pétrifie tout ce qui te fait face, toutes les 20 s",
+    "objet": "carrot_on_a_stick",
+    "degats": 6,
+    "coups_par_seconde": 1.6,
+    "rarete": "epic"
+  }
+}

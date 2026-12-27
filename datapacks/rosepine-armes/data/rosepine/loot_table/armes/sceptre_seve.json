@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "rosepine:armes/sceptre_seve",
+              "minecraft:item_name": {
+                "text": "Sceptre de Sève",
+                "color": "green"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "Clic droit : te soigne, toi et tes amis",
+                  "color": "gray",
+                  "italic": false
+                }
+              ],
+              "minecraft:custom_data": {
+                "arme": "rosepine:sceptre_seve"
+              },
+              "minecraft:rarity": "rare",
+              "minecraft:max_stack_size": 1,
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "amount": 5,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "amount": -2.4,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:unbreakable": {}
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

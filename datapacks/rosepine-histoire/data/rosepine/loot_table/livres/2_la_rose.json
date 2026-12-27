@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "La rose"
+                },
+                "author": "Myrte",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Méduse tressait mieux que nous tous. Elle avait aussi des yeux à te faire oublier ta phrase.\n\nUn jour, elle regarda une rose, très longtemps, pour qu'elle ne fane pas."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "La rose ne fana pas. Elle devint de la pierre, au pétale près.\n\nMéduse la trouva parfaite. Nous aussi, hélas."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "On lui apporta un vieux chien. Puis un père malade. « Regarde-le, qu'on le garde. »\n\nElle les garda tous. Aucun ne dit merci."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ensuite, ses yeux n'attendirent plus qu'elle veuille.\n\nLes roses qu'elle n'osait plus regarder, elle les jetait par-dessus le mur. Elles ont mal pris la chose. Ce sont les ronces."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

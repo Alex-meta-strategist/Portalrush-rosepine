@@ -1,0 +1,10 @@
+# Dryade, animation « seve », pose 6
+scoreboard players set @s moteur.pose 95
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.0043f,-0.74394f,-0.119f],left_rotation:[-0.1478f,0f,0f,0.989f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-0.06814f,-0.059f],left_rotation:[-0.0804f,0f,0f,0.9968f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-0.49694f,-0.3449f],left_rotation:[-0.067f,0f,0f,0.9978f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.3767f,-0.57834f,0.2051f],left_rotation:[-0.7362f,0.0603f,-0.1129f,0.6645f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.3845f,-0.26324f,0.772f],left_rotation:[-0.933f,0.123f,-0.0575f,0.3334f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.3766f,-0.57824f,0.2053f],left_rotation:[-0.7365f,-0.0601f,0.1128f,0.6643f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.3847f,-0.26234f,0.7721f],left_rotation:[-0.9334f,-0.1227f,0.0575f,0.3324f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

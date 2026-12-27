@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "rosepine:armes/arc_meduse",
+              "minecraft:item_name": {
+                "text": "Arc de Méduse",
+                "color": "light_purple"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "Chaque flèche change un instant la cible en pierre",
+                  "color": "gray",
+                  "italic": false
+                }
+              ],
+              "minecraft:custom_data": {
+                "arme": "rosepine:arc_meduse"
+              },
+              "minecraft:rarity": "epic",
+              "minecraft:max_stack_size": 1,
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "amount": 3,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "amount": -2.4,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:max_damage": 1200,
+              "minecraft:enchantments": {
+                "minecraft:power": 4,
+                "minecraft:infinity": 1,
+                "minecraft:unbreaking": 3
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

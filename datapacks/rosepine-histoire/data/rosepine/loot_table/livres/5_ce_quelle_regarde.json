@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Ce qu'elle regarde"
+                },
+                "author": "Myrte",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Si tu lis ceci, elle a fermé les yeux.\n\nMerci. Je crois qu'elle aurait dit merci aussi, elle."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les gens de pierre ne reviendront pas. Je suis allée leur parler quand même. J'ai enlevé la mousse sur le nez de mon frère."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les ronces vont redevenir des roses, avec du temps et un peu de fermeté.\n\nLes bœufs, je ne sais pas. Je leur ai laissé la porte ouverte."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Cette nuit, j'ai planté un cyprès pour elle. Il est tout petit.\n\nJe l'ai regardé longtemps. Il a poussé quand même."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

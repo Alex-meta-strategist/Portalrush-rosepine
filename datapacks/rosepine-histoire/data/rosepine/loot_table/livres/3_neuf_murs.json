@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Neuf ans, neuf murs"
+                },
+                "author": "Myrte",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "C'est elle qui a demandé le labyrinthe. « Enfermez-moi, et ne me dites pas le chemin. »\n\nNous avons bâti un anneau par an, en partant d'elle."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les premiers sont en marbre. Puis en pierre. Les derniers sont des haies : il ne restait plus personne pour tailler."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les bœufs du chantier n'ont jamais voulu ressortir. À force de monter la garde, ils se sont mis debout. On leur a laissé les haches.\n\nQui les leur aurait reprises ?"
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Un conseil. Ils chargent tout droit et réfléchissent après. Mets un mur derrière toi, puis enlève-toi.\n\nLe mur gagne toujours."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

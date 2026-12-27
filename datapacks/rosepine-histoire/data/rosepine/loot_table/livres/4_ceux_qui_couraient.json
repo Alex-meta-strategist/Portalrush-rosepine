@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Ceux qui couraient"
+                },
+                "author": "Myrte",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Tu les as vus, les gens de pierre. Ce sont des curieux. Ils sont allés au milieu, ils ont regardé, et ils ont couru.\n\nPas assez vite."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ils ont gardé le sens de leur course : tous s'éloignent d'elle.\n\nSi tu tiens vraiment à la trouver, marche vers ce qu'ils fuient."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Là-bas, quand elle se cache le visage, tourne-lui le dos. Ou mets une colonne entre vous.\n\nElle prévient. Elle a toujours été polie."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Aurel, lui, est venu avec une faucille et un bouclier si bien poli qu'il s'y regardait.\n\nC'était la bonne idée. Lever le bouclier. La lever, elle, pas s'y recoiffer."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

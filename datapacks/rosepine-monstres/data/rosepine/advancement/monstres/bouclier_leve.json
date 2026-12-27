@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "leve": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:shield"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "rosepine:monstres/meduse/pouvoir/bouclier_leve"
+  }
+}

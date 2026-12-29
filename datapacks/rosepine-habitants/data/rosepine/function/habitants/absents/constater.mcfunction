@@ -1,5 +1,5 @@
 # ... sauf si son habitant répond présent. Au 4e soupçon, il est déclaré vaincu.
-execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=rosepine.habitant,tag=!rosepine.v2,scores={moteur.mort=0}] at @s run function gardes:quitter
+execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=rosepine.habitant,tag=!rosepine.v3,scores={moteur.mort=0}] at @s run function gardes:quitter
 execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=rosepine.habitant] run function rosepine:habitants/absents/present
 execute if score #p0 rosepine.absent matches 4.. if score #p0 rosepine.etat matches 1 run scoreboard players set #p0 rosepine.etat 2
 execute if score #p1 rosepine.absent matches 4.. if score #p1 rosepine.etat matches 1 run scoreboard players set #p1 rosepine.etat 2

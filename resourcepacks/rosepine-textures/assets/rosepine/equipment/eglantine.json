@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "rosepine:eglantine"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "rosepine:eglantine"
+      }
+    ]
+  }
+}

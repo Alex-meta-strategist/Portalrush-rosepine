@@ -3,7 +3,7 @@
     python fabriquer_ile.py [--graine 7] [--sans-monde]
 
 Écrit ../monde (jamais par-dessus un monde existant), ../images/plan.png et terrain-rosepine.npz à côté du dépôt.
-La forêt reprend les mesures du monde d'Alex : cyprès en feuilles d'azalée de 11 à 19 blocs, un tous les 10 blocs environ,
+La forêt reprend les mesures du monde du créateur : cyprès en feuilles d'azalée de 11 à 19 blocs, un tous les 10 blocs environ,
 sol à moitié d'herbe, un quart de mousse, un quart de pavés. Le tracé du labyrinthe est dans dedale.py.
 """
 import argparse
@@ -202,7 +202,7 @@ def peindre(ch, m, d, haut, bas, X, Z, R, chemin, g):
     usure = np.clip((chemin - 2 - bruit((N, N), 14, g + 11, 2)) / 5, 0, 1)
     veines = np.minimum(veines, .02 + usure * .9) + r.normal(0, .022, (N, N))
     foret = R > BORD + 3
-    s1, s2, s3 = np.quantile(veines[m & foret], [.14, .25, .76])                # les proportions du monde d'Alex
+    s1, s2, s3 = np.quantile(veines[m & foret], [.14, .25, .76])                # les proportions du monde du créateur
     sol = np.array([ch.b(b) for b in ("cobblestone", "mossy_cobblestone", "grass_block", "moss_block")])[np.digitize(veines, [s1, s2, s3])]
     marche = haut > ni.minimum_filter(np.where(m, haut, 999), footprint=np.array([[0, 1, 0], [1, 1, 1], [0, 1, 0]]))
     sol = np.where(marche & (sol == ch.b("grass_block")) & (bruit((N, N), 9, g + 12, 2) > -.35), ch.b("moss_block"), sol)

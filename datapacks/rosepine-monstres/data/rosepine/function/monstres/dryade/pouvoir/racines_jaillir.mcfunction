@@ -8,7 +8,7 @@ scoreboard players operation #eph moteur.var > #ros_eph moteur.var
 execute as @n[type=minecraft:item_display,tag=moteur.ephemere,tag=moteur.neuf] at @s run tp @s ~ ~1 ~
 tag @e[type=minecraft:item_display,tag=moteur.ephemere] remove moteur.neuf
 execute positioned ~ ~.4 ~ run effect give @a[tag=moteur.proie,distance=..1.7] minecraft:slowness 2 5
-execute positioned ~ ~.4 ~ as @e[type=#moteur:cibles,distance=..1.7] run damage @s 6 minecraft:sweet_berry_bush
+execute positioned ~ ~.4 ~ as @e[type=#moteur:cibles,distance=..1.7] run function moteur:frapper {degats:1.2,magie:100,element:"sift",par:""}
 playsound minecraft:block.roots.break hostile @a[distance=..48] ~ ~ ~ 1.6 0.5
 playsound minecraft:entity.evoker_fangs.attack hostile @a[distance=..48] ~ ~ ~ 0.9 0.6
 particle minecraft:block{block_state:"minecraft:rooted_dirt"} ~ ~.3 ~ .7 .3 .7 0.15 40 normal @a[distance=..64]

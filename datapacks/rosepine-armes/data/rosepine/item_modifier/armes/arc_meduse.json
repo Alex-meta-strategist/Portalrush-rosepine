@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Chaque flèche change un instant la cible en pierre",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Épique, niveau 1",
+        "color": "#f07af0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +10 End",
+          "color": "#c58bff",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "rosepine:arc_meduse",
+      "affinites": {
+        "end": 10
+      }
+    },
+    "minecraft:rarity": "epic"
+  }
+}

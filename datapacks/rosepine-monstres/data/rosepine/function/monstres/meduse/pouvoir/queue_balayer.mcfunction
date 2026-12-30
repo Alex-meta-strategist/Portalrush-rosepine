@@ -1,6 +1,6 @@
 # Méduse. La queue fauche au ras du sol, tout autour : on l'évite en sautant.
 tag @s add moteur.frappeur
-execute as @e[type=#moteur:cibles,distance=..6.4] if predicate moteur:au_sol run damage @s 13 minecraft:mob_attack by @n[tag=moteur.frappeur]
+execute as @e[type=#moteur:cibles,distance=..6.4] if predicate moteur:au_sol run function moteur:frapper {degats:2.9,magie:50,element:"sift",par:"@n[tag=moteur.frappeur]"}
 tag @s remove moteur.frappeur
 playsound minecraft:entity.player.attack.sweep hostile @a[distance=..48] ~ ~ ~ 2 0.6
 playsound minecraft:block.calcite.break hostile @a[distance=..48] ~ ~ ~ 1.8 0.6

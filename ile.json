@@ -2,6 +2,7 @@
   "id": "rosepine",
   "nom": "Rosépine",
   "devise": "Ne la regarde pas",
+  "niveau": 1,
   "depart": {
     "x": 6,
     "y": 120,

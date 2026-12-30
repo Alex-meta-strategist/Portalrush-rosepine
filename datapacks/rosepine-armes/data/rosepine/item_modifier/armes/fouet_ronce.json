@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Frappe de loin et retient la cible",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Peu commun, niveau 1",
+        "color": "#f2e35c",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +4 Sift",
+          "color": "#ff8fa8",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "rosepine:fouet_ronce",
+      "affinites": {
+        "sift": 4
+      }
+    },
+    "minecraft:rarity": "uncommon"
+  }
+}

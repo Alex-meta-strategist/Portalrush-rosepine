@@ -17,3 +17,7 @@ scoreboard players operation @s moteur.recharge2 += #t moteur.var
 execute store result score @s moteur.bruit run random value 40..160
 scoreboard players operation @s moteur.bruit += #t moteur.var
 tag @s add moteur.permanent
+function affinites:monstre/neuf
+scoreboard players set @s affinites.armure 30
+scoreboard players set @s affinites.sift 40
+scoreboard players set @s affinites.end 30

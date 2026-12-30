@@ -5,9 +5,9 @@ execute unless entity @n[type=!minecraft:player,type=!minecraft:item_display,nbt
 scoreboard players set @s rosepine.armes.coups 0
 tag @s add rosepine.armes.porteur
 tag @n[type=!minecraft:player,type=!minecraft:item_display,nbt={HurtTime:10s},distance=..8] add rosepine.armes.source
-execute as @e[type=#rosepine:armes/ennemis,tag=!rosepine.armes.source,distance=..4.5] run damage @s 12 minecraft:player_attack by @p[tag=rosepine.armes.porteur]
+execute as @e[type=#rosepine:armes/ennemis,tag=!rosepine.armes.source,distance=..4.5] run damage @s 5 minecraft:player_attack by @p[tag=rosepine.armes.porteur]
 # la cible vient d'encaisser le coup : le jeu ne compte que ce qui dépasse, d'où ce chiffre plus grand
-execute as @n[tag=rosepine.armes.source,distance=..8] run damage @s 26 minecraft:mob_attack by @p[tag=rosepine.armes.porteur]
+execute as @n[tag=rosepine.armes.source,distance=..8] run damage @s 11 minecraft:mob_attack by @p[tag=rosepine.armes.porteur]
 tag @e[tag=rosepine.armes.source,distance=..12] remove rosepine.armes.source
 tag @s remove rosepine.armes.porteur
 particle minecraft:sweep_attack ~ ~1 ~ 1.8 .1 1.8 0 10 normal @a[distance=..64]

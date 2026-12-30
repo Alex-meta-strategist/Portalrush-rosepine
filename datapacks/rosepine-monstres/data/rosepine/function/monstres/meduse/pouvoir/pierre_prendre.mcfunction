@@ -2,7 +2,7 @@
 scoreboard players set @s rosepine.monstres.pierre 0
 scoreboard players operation @s rosepine.monstres.libre = #t moteur.var
 scoreboard players add @s rosepine.monstres.libre 50
-damage @s 14 minecraft:magic by @n[tag=rosepine.monstres.vise]
+function moteur:frapper {degats:3.1,magie:100,element:"end",par:"@n[tag=rosepine.monstres.vise]"}
 attribute @s minecraft:movement_speed modifier add rosepine:pierre -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add rosepine:pierre -1 add_multiplied_total
 effect give @s minecraft:mining_fatigue 3 3 true
